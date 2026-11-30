@@ -32316,10 +32316,10 @@
   "privacy_default": "default",
   "open_source": true,
   "launched": 2022,
-  "last_activity": "2026-11-17",
+  "last_activity": "2026-11-26",
   "website": "https://eigenwallet.org",
   "github": "https://github.com/eigenwallet/core",
-  "x": null,
+  "x": "https://x.com/eigenwallet",
   "docs": null,
   "adoption": "324 GitHub stars; about 49,663 asset downloads across the latest 100 releases (GitHub API, 2026-11-17)",
   "sources": [
@@ -32333,7 +32333,8 @@
    "https://github.com/eigenwallet/core/releases/tag/5.0.4",
    "https://api.github.com/repos/eigenwallet/core/releases",
    "https://github.com/basicswap/basicswap",
-   "https://github.com/haveno-dex/haveno"
+   "https://github.com/haveno-dex/haveno",
+   "https://x.com/monero/status/2126040321683497026"
   ],
   "confidence": "medium",
   "notes": "Non-custodial, no accounts; users swap with independent market makers. Repo created 2022-04-13 as a fork of comit-network/xmr-btc-swap (COMIT launched BTC-XMR swaps in 2021). Mobile listed as coming soon; a Monero CCS proposal mentioned on site. status rests on site, GitHub and listed sources."
@@ -72153,7 +72154,7 @@
   "tier": "C",
   "tier_reason": "Listed in the z.cash ecosystem directory, but its website shows only a title and no release, download or usage evidence",
   "status": "unknown",
-  "one_liner": "Self-custodial web and desktop wallet for Zcash shielded transactions, with planned swaps, lending and dapp access",
+  "one_liner": "Self-custodial wallet that started with Zcash shielded transactions, now with NEAR Intents swaps built in, plus planned lending and dapp access",
   "hides": [
    "sender",
    "receiver",
@@ -72166,15 +72167,16 @@
   "privacy_default": "unknown",
   "open_source": null,
   "launched": null,
-  "last_activity": null,
+  "last_activity": "2026-11-28",
   "website": "https://www.zknoir.com/",
   "github": null,
-  "x": null,
+  "x": "https://x.com/noir_wallet",
   "docs": null,
   "adoption": null,
   "sources": [
    "https://www.zknoir.com/",
-   "https://z.cash/ecosystem/noir-wallet/"
+   "https://z.cash/ecosystem/noir-wallet/",
+   "https://x.com/NEARProtocol/status/2126691330621632610"
   ],
   "confidence": "low",
   "notes": "Not related to the Noir ZK language (separate row 'Noir'). Features such as swaps and lending are described as planned."
