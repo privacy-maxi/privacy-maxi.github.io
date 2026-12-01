@@ -14139,7 +14139,7 @@
    "bloc"
   ],
   "tier": "D",
-  "tier_reason": "Domain bloc.money redirects to a lottery site; repos marked deprecated, last pushed 2018-11",
+  "tier_reason": "Domain bloc.money redirects to a lottery site; repos marked deprecated, last pushed 2018-11. Website link removed 2026-12-02: the domain bloc.money now serves unrelated content.",
   "status": "abandoned",
   "one_liner": "CryptoNote coin with browser mining",
   "hides": [
@@ -14156,17 +14156,17 @@
   "open_source": true,
   "launched": null,
   "last_activity": "2018-11-25",
-  "website": "https://bloc.money",
+  "website": null,
   "github": "https://github.com/furiousteam/BLOC-2.0-deprecated",
   "x": null,
   "docs": null,
   "adoption": null,
   "sources": [
-   "https://bloc.money",
+   "bloc.money (link removed 2026-12-02: the domain now serves unrelated content)",
    "https://github.com/furiousteam/BLOC-2.0-deprecated"
   ],
   "confidence": "medium",
-  "notes": "status based on website, GitHub and CoinGecko checks only."
+  "notes": "status based on website, GitHub and CoinGecko checks only. Website link removed 2026-12-02: the domain bloc.money now serves unrelated content."
  },
  {
   "id": "block-qualified",
@@ -33529,7 +33529,7 @@
    "elya"
   ],
   "tier": "D",
-  "tier_reason": "Domain now serves an unrelated gambling site (2026-11-17), wallet repo idle since 2019-06; abandoned",
+  "tier_reason": "Domain now serves an unrelated gambling site (2026-11-17), wallet repo idle since 2019-06; abandoned. Website link removed 2026-12-02: the domain elyatel.com now serves unrelated content.",
   "status": "abandoned",
   "one_liner": "CryptoNote-family coin listed in a 2019 community coin list",
   "hides": [
@@ -33546,18 +33546,18 @@
   "open_source": true,
   "launched": null,
   "last_activity": "2019-06-04",
-  "website": "https://elyatel.com",
+  "website": null,
   "github": "https://github.com/elyacoin/elyacoinwallet",
   "x": null,
   "docs": null,
   "adoption": null,
   "sources": [
    "https://github.com/aeugenegray/cryptonote-coins-list",
-   "https://elyatel.com",
+   "elyatel.com (link removed 2026-12-02: the domain now serves unrelated content)",
    "https://github.com/elyacoin/elyacoinwallet"
   ],
   "confidence": "medium",
-  "notes": "CryptoNote-family coin. status rests on the website and GitHub checks."
+  "notes": "CryptoNote-family coin. status rests on the website and GitHub checks. Website link removed 2026-12-02: the domain elyatel.com now serves unrelated content."
  },
  {
   "id": "email-wallet",
@@ -50177,7 +50177,7 @@
    "ethereum"
   ],
   "tier": "D",
-  "tier_reason": "Sunset: the official PSE project page says Interep has been sunset (status Inactive, funding Archived); interep.link now serves an unrelated site and contracts were last pushed Feb 2023",
+  "tier_reason": "Sunset: the official PSE project page says Interep has been sunset (status Inactive, funding Archived); interep.link now serves an unrelated site and contracts were last pushed Feb 2023. Website link removed 2026-12-02: the domain interep.link now serves unrelated content.",
   "status": "abandoned",
   "one_liner": "PSE anti-sybil service that let users prove Web2 reputation (GitHub, Twitter, Reddit) via Semaphore groups without revealing identity",
   "hides": [
@@ -50191,19 +50191,19 @@
   "open_source": true,
   "launched": null,
   "last_activity": "2023-09-12",
-  "website": "https://interep.link",
+  "website": null,
   "github": "https://github.com/interep-project",
   "x": null,
   "docs": "https://docs.interep.link/",
   "adoption": "28 GitHub stars on interep-project/contracts (GitHub, 2026-11-17)",
   "sources": [
-   "https://interep.link",
+   "interep.link (link removed 2026-12-02: the domain now serves unrelated content)",
    "https://api.github.com/repos/interep-project/contracts",
    "https://github.com/web3privacy/explorer-data/tree/main/src/projects/interep",
    "https://pse.dev/projects/interep"
   ],
   "confidence": "high",
-  "notes": "Listed as sunset in the W3PN explorer data and inactive at PSE. Domain lapsed to an unrelated owner. status from official sites, GitHub API, DefiLlama and CoinGecko only."
+  "notes": "Listed as sunset in the W3PN explorer data and inactive at PSE. Domain lapsed to an unrelated owner. status from official sites, GitHub API, DefiLlama and CoinGecko only. Website link removed 2026-12-02: the domain interep.link now serves unrelated content."
  },
  {
   "id": "internet-identity",
@@ -59732,7 +59732,7 @@
    "marketcash"
   ],
   "tier": "D",
-  "tier_reason": "Abandoned: marketcash.io now serves an unrelated trading and casino spam page and explorer.marketcash.io is unreachable (2026-11-17); repo marketcashnet/mkt last pushed 2020-03-09; CoinPaprika marks it inactive (last data 2025-02-04).",
+  "tier_reason": "Abandoned: marketcash.io now serves an unrelated trading and casino spam page and explorer.marketcash.io is unreachable (2026-11-17); repo marketcashnet/mkt last pushed 2020-03-09; CoinPaprika marks it inactive (last data 2025-02-04). Website link removed 2026-12-02: the domain marketcash.io now serves unrelated content.",
   "status": "abandoned",
   "one_liner": "CryptoNote-family coin (ring signatures, stealth addresses) from the 2018 era; no longer maintained.",
   "hides": [
@@ -59749,7 +59749,7 @@
   "open_source": true,
   "launched": null,
   "last_activity": "2020-03-09",
-  "website": "http://marketcash.io",
+  "website": null,
   "github": "https://github.com/marketcashnet/mkt",
   "x": null,
   "docs": null,
@@ -59757,13 +59757,12 @@
   "sources": [
    "https://github.com/aeugenegray/cryptonote-coins-list",
    "https://api.github.com/repos/aeugenegray/cryptonote-coins-list",
-   "http://marketcash.io",
+   "marketcash.io (link removed 2026-12-02: the domain now serves unrelated content)",
    "https://api.coinpaprika.com/v1/coins/mkt-marketcash",
-   "https://api.github.com/repos/marketcashnet/mkt",
-   "http://explorer.marketcash.io/"
+   "https://api.github.com/repos/marketcashnet/mkt"
   ],
   "confidence": "medium",
-  "notes": "marketcash.io now serves an unrelated trading and casino spam page; CoinPaprika marks it inactive (last data 2025-02-04). status rests on site probes, GitHub and price APIs."
+  "notes": "marketcash.io now serves an unrelated trading and casino spam page; CoinPaprika marks it inactive (last data 2025-02-04). status rests on site probes, GitHub and price APIs. Website link removed 2026-12-02: the domain marketcash.io now serves unrelated content."
  },
  {
   "id": "marlin",
@@ -72884,7 +72883,7 @@
    "ethereum"
   ],
   "tier": "D",
-  "tier_reason": "Abandoned: notebooklabs.xyz returns HTTP 520 and all repos were last pushed Nov 2023 (about 36 months)",
+  "tier_reason": "Abandoned: notebooklabs.xyz returns HTTP 520 and all repos were last pushed Nov 2023 (about 36 months). Website link removed 2026-12-02: the domain notebooklabs.xyz now serves unrelated content.",
   "status": "abandoned",
   "one_liner": "Built Zephyr, a non-custodial fiat onramp using ZK proofs of CashApp, Venmo and Google Pay payments; also explored anonymous KYC",
   "hides": [
@@ -72899,18 +72898,18 @@
   "open_source": true,
   "launched": null,
   "last_activity": "2023-11-27",
-  "website": "https://www.notebooklabs.xyz",
+  "website": null,
   "github": "https://github.com/Notebook-Labs",
   "x": null,
   "docs": null,
   "adoption": "2 GitHub stars on CashApp-Zephyr (GitHub, 2026-11-17)",
   "sources": [
-   "https://www.notebooklabs.xyz",
+   "notebooklabs.xyz (link removed 2026-12-02: the domain now serves unrelated content)",
    "https://api.github.com/repos/Notebook-Labs/CashApp-Zephyr",
    "https://api.github.com/orgs/Notebook-Labs/repos"
   ],
   "confidence": "medium",
-  "notes": "Re-categorized from zk-identity-credentials to zktls-private-data: its shipped product proved off-chain payment data. Not the Zephyr Protocol stablecoin. status from official sites, GitHub API, DefiLlama and CoinGecko only."
+  "notes": "Re-categorized from zk-identity-credentials to zktls-private-data: its shipped product proved off-chain payment data. Not the Zephyr Protocol stablecoin. status from official sites, GitHub API, DefiLlama and CoinGecko only. Website link removed 2026-12-02: the domain notebooklabs.xyz now serves unrelated content."
  },
  {
   "id": "notrace-solana",
@@ -78448,7 +78447,7 @@
    "origo"
   ],
   "tier": "D",
-  "tier_reason": "Last GitHub push 2020-03-31 (6+ years idle); origo.network now serves a static copy of the old site that embeds web.archive.org snapshot paths (20240923) under SEO meta text about crypto trading and NFTs, so the project site is effectively an archive mirror",
+  "tier_reason": "Last GitHub push 2020-03-31 (6+ years idle); origo.network now serves a static copy of the old site that embeds web.archive.org snapshot paths (20240923) under SEO meta text about crypto trading and NFTs, so the project site is effectively an archive mirror. Website link removed 2026-12-02: the domain origo.network now serves unrelated content.",
   "status": "abandoned",
   "one_liner": "Privacy-preserving smart contract platform with optional zk private transactions; abandoned",
   "hides": [
@@ -78464,18 +78463,18 @@
   "open_source": true,
   "launched": null,
   "last_activity": "2020-03-31",
-  "website": "https://origo.network/",
+  "website": null,
   "github": "https://github.com/origolab/origo",
   "x": null,
   "docs": null,
   "adoption": null,
   "sources": [
-   "https://origo.network/",
+   "origo.network (link removed 2026-12-02: the domain now serves unrelated content)",
    "https://github.com/origolab/origo",
    "http://web.archive.org/cdx/search/cdx?url=origo.network&from=2020&output=json&collapse=digest"
   ],
   "confidence": "medium",
-  "notes": "status based on direct site, GitHub, DefiLlama and CoinGecko checks."
+  "notes": "status based on direct site, GitHub, DefiLlama and CoinGecko checks. Website link removed 2026-12-02: the domain origo.network now serves unrelated content."
  },
  {
   "id": "orion-finance",
@@ -94330,7 +94329,7 @@
    "ethereum"
   ],
   "tier": "D",
-  "tier_reason": "Service gone: securerpc.com now serves an unrelated Australian football news site and the api.securerpc.com RPC host does not resolve (both checked 2026-11-17); SecureRPC repos last pushed 2025-02",
+  "tier_reason": "Service gone: securerpc.com now serves an unrelated Australian football news site and the api.securerpc.com RPC host does not resolve (both checked 2026-11-17); SecureRPC repos last pushed 2025-02. Website link removed 2026-12-02: the domain securerpc.com now serves unrelated content.",
   "status": "shut-down",
   "one_liner": "Manifold Finance JSON-RPC and relay service that offered frontrunning protection and private transaction submission on Ethereum",
   "hides": [
@@ -94344,24 +94343,23 @@
   "open_source": true,
   "launched": 2022,
   "last_activity": "2025-02-03",
-  "website": "https://securerpc.com",
+  "website": null,
   "github": "https://github.com/manifoldfinance",
   "x": "https://x.com/foldfinance",
   "docs": null,
   "adoption": null,
   "sources": [
-   "https://securerpc.com",
+   "securerpc.com (link removed 2026-12-02: the domain now serves unrelated content)",
    "http://web.archive.org/web/20230102235323/https://securerpc.com/",
    "https://github.com/manifoldfinance/securerpc-protect",
    "https://api.github.com/orgs/manifoldfinance/repos",
    "https://github.com/web3privacy/explorer-data/tree/main/src/projects/secure-rpc",
    "https://github.com/web3privacy/web3privacy",
-   "https://api.securerpc.com/v1",
    "https://web.archive.org/cdx/search/cdx?url=securerpc.com&output=json&limit=3&fl=timestamp,statuscode",
    "https://raw.githubusercontent.com/web3privacy/explorer-data/main/src/projects/secure-rpc/index.yaml"
   ],
   "confidence": "medium",
-  "notes": "Archived site (Jan 2023) described frontrunning protection, trade privacy, Flashbots-compatible methods and block building for validators. Domain has been repurposed, so the service is treated as shut down. Manifold Finance GitHub org still has other activity (openmev 2025-09). Recategorized from query-read-privacy to mev-encrypted-mempools (MEV-protection RPC). status relies on primary sources (websites, GitHub API, docs)."
+  "notes": "Archived site (Jan 2023) described frontrunning protection, trade privacy, Flashbots-compatible methods and block building for validators. Domain has been repurposed, so the service is treated as shut down. Manifold Finance GitHub org still has other activity (openmev 2025-09). Recategorized from query-read-privacy to mev-encrypted-mempools (MEV-protection RPC). status relies on primary sources (websites, GitHub API, docs). Website link removed 2026-12-02: the domain securerpc.com now serves unrelated content."
  },
  {
   "id": "secureshift",
@@ -102866,7 +102864,7 @@
    "other"
   ],
   "tier": "D",
-  "tier_reason": "Abandoned: stardustco.org now hosts an unrelated events business, no repository listed",
+  "tier_reason": "Abandoned: stardustco.org now hosts an unrelated events business, no repository listed. Website link removed 2026-12-02: the domain stardustco.org now serves unrelated content.",
   "status": "abandoned",
   "one_liner": "CryptoNote-family PoW coin (STDU) from 2018",
   "hides": [
@@ -102883,19 +102881,19 @@
   "open_source": null,
   "launched": null,
   "last_activity": "2018-11-29",
-  "website": "http://stardustco.org/",
+  "website": null,
   "github": "https://github.com/goodstardust/stardustcoin",
   "x": null,
   "docs": null,
   "adoption": null,
   "sources": [
    "https://github.com/aeugenegray/cryptonote-coins-list",
-   "http://stardustco.org/",
+   "stardustco.org (link removed 2026-12-02: the domain now serves unrelated content)",
    "https://github.com/goodstardust/stardustcoin",
    "https://github.com/goodstardust/stardustcoinwallet"
   ],
   "confidence": "low",
-  "notes": null
+  "notes": "Website link removed 2026-12-02: the domain stardustco.org now serves unrelated content."
  },
  {
   "id": "starknet-lightning-privacy-mixer",
@@ -108554,7 +108552,7 @@
    "handshake"
   ],
   "tier": "D",
-  "tier_reason": "Wayback snapshots through 2026-03-15 show thunderbolt.com as 'Thunderbolt by Spaceship' domain messaging; on 2026-11-17 the same domain, served from spaceship-cdn.com, offers an AI website receptionist with no messaging product.",
+  "tier_reason": "Wayback snapshots through 2026-03-15 show thunderbolt.com as 'Thunderbolt by Spaceship' domain messaging; on 2026-11-17 the same domain, served from spaceship-cdn.com, offers an AI website receptionist with no messaging product. Website link removed 2026-12-02: the domain thunderbolt.com now serves unrelated content.",
   "status": "pivoted",
   "one_liner": "Former domain-addressed voice, video and chat messenger by Spaceship (ICANN, HNS, ENS names); thunderbolt.com now hosts a Spaceship AI receptionist product.",
   "hides": [
@@ -108566,20 +108564,20 @@
   "open_source": null,
   "launched": null,
   "last_activity": "2026-03-15",
-  "website": "https://thunderbolt.com/",
+  "website": null,
   "github": null,
   "x": null,
   "docs": null,
   "adoption": null,
   "sources": [
-   "https://www.thunderbolt.com/",
+   "thunderbolt.com (link removed 2026-12-02: the domain now serves unrelated content)",
    "https://github.com/web3privacy/explorer-data/tree/main/src/projects/thunderbolt",
    "https://web.archive.org/web/20240222172907/https://thunderbolt.com/",
    "https://web.archive.org/web/20260315022750/https://thunderbolt.com/",
    "https://web.archive.org/web/20220517105112/https://thunderbolt.com/"
   ],
   "confidence": "medium",
-  "notes": "Operated by Spaceship (domain registrar). Domain was listed for sale on Dan.com in May 2022; messenger site seen in Wayback from Feb 2024 to Mar 2026. Pivot by the same operator inferred from shared spaceship-cdn.com assets. Closed source. W3P explorer-data marks it sunset."
+  "notes": "Operated by Spaceship (domain registrar). Domain was listed for sale on Dan.com in May 2022; messenger site seen in Wayback from Feb 2024 to Mar 2026. Pivot by the same operator inferred from shared spaceship-cdn.com assets. Closed source. W3P explorer-data marks it sunset. Website link removed 2026-12-02: the domain thunderbolt.com now serves unrelated content."
  },
  {
   "id": "tickr-app",
