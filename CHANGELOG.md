@@ -3,6 +3,11 @@
 What changed on the map, newest first. Data corrections come from the correction form and from our own re-checks;
 each one cites its source in the row it touched.
 
+## 2026-12-04
+- HRF Bitcoin Development Fund: latest grant round moved to 2026-11-25 (seven projects, including financial privacy).
+- Orchard: notes that the Orchard pool has accepted only withdrawals since NU6.3 (2026-07-28), when Ironwood replaced it.
+- NEAR AI Cloud: added its three published privacy tiers and how many models sit in each.
+
 ## 2026-12-01
 - Removed the website links of nine dead projects whose domains now serve gambling, spam or unrelated businesses
   (Bloc.money, Elya, Interep, MarketCash, Notebook labs, Origo, Secure RPC, Stardust Coin, Thunderbolt). Each row keeps

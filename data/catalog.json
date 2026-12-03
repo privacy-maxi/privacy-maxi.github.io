@@ -47411,7 +47411,7 @@
    "nostr"
   ],
   "tier": "S",
-  "tier_reason": "Running since 2020, regular rounds (26 projects, 1.5B sats, 2026-04-01), USD 11.8M to 367 projects since launch; reference funder for Bitcoin privacy",
+  "tier_reason": "Running since 2020 with regular rounds, the latest on 2026-11-25 (7 projects including financial privacy); USD 11.8M to 367 projects since launch; reference funder for Bitcoin privacy",
   "status": "production",
   "one_liner": "Human Rights Foundation grant fund for Bitcoin and Nostr FOSS, including Bitcoin privacy work such as CoinJoin and P2P privacy",
   "hides": [],
@@ -47420,13 +47420,14 @@
   "privacy_default": "n/a",
   "open_source": null,
   "launched": 2020,
-  "last_activity": "2026-04-01",
+  "last_activity": "2026-11-25",
   "website": "https://hrf.org",
   "github": null,
   "x": null,
   "docs": null,
   "adoption": "USD 11.8M in BTC granted to 367 projects in 68 countries since 2020; 1.5B sats to 26 projects in the Apr 2026 round (hrf.org, 2026-04-01)",
   "sources": [
+   "https://hrf.org/latest/hrf-bitcoin-development-fund-supports-seven-freedom-tech-projects-worldwide/",
    "https://hrf.org/latest/hrfs-bitcoin-development-fund-announces-support-for-26-projects-worldwide/"
   ],
   "confidence": "high",
@@ -69577,7 +69578,7 @@
    "multichain"
   ],
   "tier": "B",
-  "tier_reason": "Live paid API listing 64 models (11 private in TEEs); usage not published",
+  "tier_reason": "Live paid API listing 64 models (11 private in TEEs); usage not published. Its model page labels three privacy tiers (read 2026-12-01): 13 of 65 models run in NEAR's own enclave, 4 in third-party enclaves, and 48 are 'Incognito', which hides the account but runs the model at the provider with no hardware privacy guarantee.",
   "status": "production",
   "one_liner": "OpenAI-compatible inference API serving open-weight models inside Intel TDX and NVIDIA GPU TEEs with attestation",
   "hides": [
@@ -69591,7 +69592,7 @@
   "privacy_default": "default",
   "open_source": true,
   "launched": null,
-  "last_activity": "2026-11-17",
+  "last_activity": "2026-12-01",
   "website": "https://near.ai",
   "github": "https://github.com/nearai/cloud-api",
   "x": null,
@@ -69600,7 +69601,8 @@
   "sources": [
    "https://near.ai",
    "https://api.github.com/orgs/nearai/repos",
-   "https://github.com/nearai/private-ml-sdk"
+   "https://github.com/nearai/private-ml-sdk",
+   "https://near.ai/models"
   ],
   "confidence": "medium",
   "notes": "Earlier private-ml-sdk repo archived; NEAR Confidential Intents is a separate row"
@@ -78262,7 +78264,7 @@
    "zcash"
   ],
   "tier": "S",
-  "tier_reason": "Reference implementation of Zcash's Orchard pool, live on mainnet since NU5 (activation height 1687104), maintained (push 2026-11-10, crate v0.11.0)",
+  "tier_reason": "Reference implementation of Zcash's Orchard pool, live on mainnet since NU5 (activation height 1687104), maintained (push 2026-11-10, crate v0.11.0). The Orchard pool itself has accepted only withdrawals since NU6.3 (2026-07-28), when the Ironwood pool replaced it after a soundness bug; this crate stays maintained.",
   "status": "mainnet",
   "one_liner": "Rust reference implementation of the Zcash Orchard shielded protocol on Halo 2, also reused by other chains",
   "hides": [
@@ -78286,7 +78288,8 @@
   "sources": [
    "https://zcash.github.io/orchard/",
    "https://github.com/zcash/orchard",
-   "https://zips.z.cash/zip-0252"
+   "https://zips.z.cash/zip-0252",
+   "https://www.theblock.co/news/ecosystems/2026-07-28-zcash-ironwood-upgrade-launching-new-shielded-pool-after-orchard-vulnerability-409934"
   ],
   "confidence": "medium",
   "notes": "split into 'Orchard (Cashu mint manager)'. DefiLlama 'Orchard' match (Gamified Mining) is an unrelated protocol. Launch year 2022 from NU5 activation."
