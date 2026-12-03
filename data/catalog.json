@@ -15050,7 +15050,7 @@
    "lightning"
   ],
   "tier": "S",
-  "tier_reason": "Onion routing section in the spec since 2016-11 and part of the BOLT v1.0 tag (2019-02-18), default for all Lightning payments; route blinding merged 2023-03-28 (PR 765); spec file updated 2026-10-13; reference specification for Lightning routing privacy.",
+  "tier_reason": "Onion routing section in the spec since 2016-11 and part of the BOLT v1.0 tag (2019-02-18), default for all Lightning payments; route blinding merged 2023-03-28 (PR 765); spec file updated 2026-10-13; reference specification for Lightning routing privacy. Onion routing hides the payer from routing nodes on every payment; hiding the recipient needs route blinding, which BOLT 12 offers use.",
   "status": "production",
   "one_liner": "Lightning spec for Sphinx onion routing of payments, route blinding for recipient anonymity, and onion messages",
   "hides": [
@@ -49055,7 +49055,7 @@
   "privacy_default": "default",
   "open_source": true,
   "launched": 2017,
-  "last_activity": "2026-11-16",
+  "last_activity": "2026-12-01",
   "website": "https://iex.ec/",
   "github": "https://github.com/iExecBlockchainComputing",
   "x": "https://x.com/iEx_ec",
@@ -78279,7 +78279,7 @@
   "privacy_default": "opt-in",
   "open_source": true,
   "launched": 2022,
-  "last_activity": "2026-11-10",
+  "last_activity": "2026-12-03",
   "website": "https://zcash.github.io/orchard/",
   "github": "https://github.com/zcash/orchard",
   "x": null,
@@ -78291,7 +78291,7 @@
    "https://zips.z.cash/zip-0252",
    "https://www.theblock.co/news/ecosystems/2026-07-28-zcash-ironwood-upgrade-launching-new-shielded-pool-after-orchard-vulnerability-409934"
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "notes": "split into 'Orchard (Cashu mint manager)'. DefiLlama 'Orchard' match (Gamified Mining) is an unrelated protocol. Launch year 2022 from NU5 activation."
  },
  {
@@ -81616,7 +81616,7 @@
   "privacy_default": "default",
   "open_source": true,
   "launched": 2020,
-  "last_activity": "2026-11-17",
+  "last_activity": "2026-12-03",
   "website": "https://phala.com",
   "github": "https://github.com/Phala-Network",
   "x": "https://x.com/PhalaNetwork",
@@ -98078,7 +98078,7 @@
   "privacy_default": "default",
   "open_source": true,
   "launched": 2015,
-  "last_activity": "2026-11-17",
+  "last_activity": "2026-12-03",
   "website": "https://sia.tech",
   "github": "https://github.com/SiaFoundation",
   "x": null,
@@ -113447,11 +113447,10 @@
    "base"
   ],
   "tier": "S",
-  "tier_reason": "In production since 2024 (about 2.4 years), changelog entries dated October 2026, over 4 million users self-reported and VVV market cap about $995 million (CoinGecko, 2026-11-17); reference consumer private-AI product",
+  "tier_reason": "In production since 2024 (about 2.4 years), changelog entries dated October 2026, over 4 million users self-reported and VVV market cap about $995 million (CoinGecko, 2026-11-17); reference consumer private-AI product. Default modes are trust-based (no-retention contracts with Venice and its GPU partners, per its privacy page read 2026-12-04); the TEE mode runs on NEAR AI Cloud and Phala, and the E2EE mode decrypts only inside a verified enclave, both for Pro users.",
   "status": "production",
-  "one_liner": "Generative AI app and API that stores chat history only on the device, proxies requests without retention, and offers TEE and E2EE inference tiers",
+  "one_liner": "Generative AI app and API that relays every request through its proxy without storing prompts and keeps chat history on the device; prompts are hidden from the GPU operator only in its paid TEE and end-to-end encrypted modes",
   "hides": [
-   "content",
    "identity",
    "metadata"
   ],
@@ -113479,7 +113478,7 @@
    "https://phala.com/",
    "https://www.coingecko.com/en/coins/venice-token"
   ],
-  "confidence": "medium",
+  "confidence": "high",
   "notes": "Default 'Private' mode is contractual (no-retention on Venice or partner GPUs); 'Anonymous' mode proxies to frontier providers that may store prompts; Pro TEE mode runs on NEAR AI Cloud and Phala; E2EE mode decrypts only inside an attested TEE. VVV token on Base (staking for API capacity) and DIEM token. DefiLlama lists Venice under Farm with TVL $0 (2026-11-17). CoinGecko API was rate limited, so no market cap. status relies on the website, GitHub and DefiLlama reads."
  },
  {
@@ -124810,7 +124809,7 @@
   "privacy_default": "default",
   "open_source": true,
   "launched": 2018,
-  "last_activity": "2026-11-16",
+  "last_activity": "2026-12-03",
   "website": "https://zips.z.cash/zip-0032",
   "github": "https://github.com/zcash/zips",
   "x": null,
@@ -129540,7 +129539,7 @@
   "privacy_default": "default",
   "open_source": true,
   "launched": 2024,
-  "last_activity": "2026-11-17",
+  "last_activity": "2026-12-01",
   "website": "https://zodl.com/",
   "github": "https://github.com/zodl-inc",
   "x": null,

@@ -7,6 +7,9 @@ each one cites its source in the row it touched.
 - HRF Bitcoin Development Fund: latest grant round moved to 2026-11-25 (seven projects, including financial privacy).
 - Orchard: notes that the Orchard pool has accepted only withdrawals since NU6.3 (2026-07-28), when Ironwood replaced it.
 - NEAR AI Cloud: added its three published privacy tiers and how many models sit in each.
+- Venice: now says what everyone gets by default (identity and metadata hidden, prompts not stored); prompts are hidden from the GPU operator only in its paid TEE and end-to-end encrypted modes.
+- BOLT 4 (Lightning onion routing): notes that hiding the recipient needs route blinding, used by BOLT 12 offers.
+- Refreshed last-activity dates for six top-tier projects from their code repositories.
 
 ## 2026-12-01
 - Removed the website links of nine dead projects whose domains now serve gambling, spam or unrelated businesses
